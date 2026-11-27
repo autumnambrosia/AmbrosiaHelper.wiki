@@ -1,0 +1,1 @@
+I want this helper to have like at least decent documentation and I feel like cramming everything into a gamebanana description isn't the best way to do that so now there's a github wiki. If I ever forget to update this then like yell at me or something
